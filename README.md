@@ -4,7 +4,7 @@ I'm a Bioinformatics MSc student at King's College London with an applied academ
 
 ### Skills
 
-- **Programming & ML**: Python (`BioPython`, `NumPy`, `SciPy`, `scikit-learn`, `seaborn`, `Pandas`, `Jupyter`, `PyTorch`, `Matplotlib`, `ImageIO`), R (`Bioconductor`, `ggplot2`, `Tidyverse`, `rmarkdown`, `R Shiny`, `Quarto`, `renv`, `RMariaDB`), SQL (`MySQL`), Bash (Unix),
+- **Programming & ML**: Python (`BioPython`, `NumPy`, `SciPy`, `scikit-learn`, `seaborn`, `Pandas`, `Jupyter`, `PyTorch`, `Matplotlib`, `ImageIO`), R (`Bioconductor`, `ggplot2`, `Tidyverse`, `rmarkdown`, `R Shiny`, `Quarto`, `renv`, `RMariaDB`), SQL (`MySQL`), Bash (Unix).
 - **Bioinformatics & Workflows:** RNA-seq (`STAR`, `Kallisto`), `Nextflow`, `Conda`, `Docker`, HPC, Git/GitHub, PyMOL, Maestro.
 
 <br>
