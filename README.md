@@ -11,4 +11,6 @@ I'm a Bioinformatics MSc student at King's College London with an applied academ
 
 > **Want to explore more of my work?** Check out my [**Starred Lists**](https://github.com/lausantcas?tab=stars) tab, where I’ve organised all of my repositories into topic-based folders so it's easy to find what you're looking for!
 
+<br>
+
 **Connect with me on LinkedIn:** [linkedin.com/in/laura-santos-casas](https://www.linkedin.com/in/laura-santos-casas/)
