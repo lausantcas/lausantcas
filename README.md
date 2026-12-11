@@ -1,6 +1,6 @@
 # Hi, I'm Laura 👋
 
-I'm a Bioinformatics MSc student at King's College London with an applied academic background in Biochemistry and Pharmaceutical Chemistry. I am passionate about data analysis and genomics through creating automated data pipelines and working with complex datasets, as well as the development of data-driven computational models. My technical focus lies in using Python, R, Bash, and SQL to analyse data, work with omics sequencing, simulate biological systems, and leverage machine learning for predictive modelling.
+I'm a Bioinformatics MSc student at King's College London with an applied academic background in Biochemistry and Pharmaceutical Chemistry. I am passionate about data analysis and genomics through creating automated data pipelines and working with complex datasets, as well as the development of data-driven computational models.
 
 ### Tech Stack
 
