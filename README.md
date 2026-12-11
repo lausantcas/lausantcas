@@ -8,7 +8,7 @@ I'm a Bioinformatics MSc student with an applied academic background in Biochemi
 
 ### Skills
 
-- **Programming & ML**: Python (`BioPython`, `NumPy`, `SciPy`, `scikit-learn`, `seaborn`, `Pandas`, `Jupyter`, `Matplotlib`, `ImageIO`), R (`Bioconductor`, `ggplot2`, `Tidyverse`, `rmarkdown`, `R Shiny`, `Quarto`, `renv`, `RMariaDB`), SQL (`MySQL`), Bash (Unix),
+- **Programming & ML**: Python (`BioPython`, `NumPy`, `SciPy`, `scikit-learn`, `seaborn`, `Pandas`, `Jupyter`, `PyTorch`, `Matplotlib`, `ImageIO`), R (`Bioconductor`, `ggplot2`, `Tidyverse`, `rmarkdown`, `R Shiny`, `Quarto`, `renv`, `RMariaDB`), SQL (`MySQL`), Bash (Unix),
 - **Bioinformatics & Workflows:** RNA-seq (`STAR`, `Kallisto`), `Nextflow`, `Conda`, `Docker`, HPC, Git/GitHub, PyMOL, Maestro.
 
 ---
