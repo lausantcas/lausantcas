@@ -5,7 +5,7 @@ I'm a Bioinformatics MSc student at King's College London with a background in B
 ### Tech Stack
 
 - **Programming & ML**: Python (`BioPython`, `NumPy`, `SciPy`, `scikit-learn`, `seaborn`, `Pandas`, `Jupyter`, `PyTorch`, `Matplotlib`, `ImageIO`), R (`Bioconductor`, `ggplot2`, `Tidyverse`, `rmarkdown`, `R Shiny`, `Quarto`, `renv`, `RMariaDB`), SQL (`MySQL`), Bash (Unix).
-- **Bioinformatics & Workflows:** RNA-seq (`STAR`, `Kallisto`), `Nextflow`, `Conda`, `Docker`, HPC, Git/GitHub, PyMOL, Maestro.
+- **Bioinformatics & Workflows:** RNA-seq (`STAR`, `Kallisto`), Nextflow, Conda, Docker, HPC & Cloud Computing, Git/GitHub, PyMOL, Maestro, Google Cloud.
 
 <br>
 
